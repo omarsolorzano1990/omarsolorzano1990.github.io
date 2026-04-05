@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Negocio DTF</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800" style="font-family: 'Poppins', sans-serif;">
+
+<!-- HERO -->
+<section class="bg-black text-white p-10 text-center">
+  <h1 class="text-4xl md:text-6xl font-bold">GANA DINERO CON IMPRESORAS DTF 🔥</h1>
+  <p class="mt-4 text-xl">Empieza tu negocio HOY </p>
+  <p class="mt-2 text-yellow-400 font-bold">⚠️ Pocas unidades disponibles</p>
+  <img src="img/impresora.jpg" loading="lazy" class="mx-auto mt-6 rounded-2xl w-full max-w-md">
+  <a href="#catalogo" class="mt-6 inline-block bg-green-500 px-8 py-4 rounded-xl text-xl">VER CATÁLOGO</a>
+</section>
+
+<!-- BUSCADOR -->
+<div class="p-4 max-w-6xl mx-auto">
+  <input type="text" id="search" placeholder="Buscar producto..." class="w-full p-3 border rounded-xl shadow">
+</div>
+
+<!-- PRODUCTOS PRINCIPALES -->
+<section class="p-8 max-w-6xl mx-auto grid md:grid-cols-2 gap-6">
+
+  <div class="producto bg-yellow-100 p-6 rounded-2xl shadow border-2 border-yellow-400">
+    <h3 class="text-2xl font-bold">KIT IMPRESORA DTF 🔥</h3>
+    <img src="img/kit.jpg" loading="lazy" class="rounded-xl mb-4 w-full">
+    <p class="text-3xl font-bold text-green-600">$30,499</p>
+    <button onclick="agregarAlCarrito('Kit Impresora DTF',30499)" class="mt-4 bg-red-600 text-white px-6 py-3 rounded-xl">LO QUIERO</button>
+    <button onclick="comprarWhatsApp('Kit Impresora DTF','$30,499')" class="mt-2 bg-green-500 text-white px-6 py-2 rounded-xl">Comprar por WhatsApp</button>
+  </div>
+
+  <div class="producto bg-yellow-100 p-6 rounded-2xl shadow border-2 border-yellow-400">
+    <h3 class="text-xl font-semibold">Impresora solo Modificada</h3>
+    <img src="img/impresora 3.jpg" loading="lazy" class="rounded-xl mb-4 w-full">
+    <p class="text-2xl font-bold text-green-600">$22,499</p>
+    <button onclick="agregarAlCarrito('Impresora solo Modificada',22499)" class="mt-4 bg-blue-600 text-white px-6 py-2 rounded-xl">Agregar</button>
+    <button onclick="comprarWhatsApp('Impresora solo Modificada','$22,499')" class="mt-2 bg-green-500 text-white px-6 py-2 rounded-xl">Comprar por WhatsApp</button>
+  </div>
+
+  <div class="producto bg-blue-100 p-6 rounded-2xl shadow border-2 border-yellow-400">
+    <h3 class="text-xl font-semibold">Kit Impresora A4</h3>
+    <img src="img/kit impresora a4.png" loading="lazy" class="rounded-xl mb-4 w-full">
+    <p class="text-2xl font-bold text-green-600">$20,499</p>
+    <button onclick="agregarAlCarrito('Impresora solo Modificada',20499)" class="mt-4 bg-blue-600 text-white px-6 py-2 rounded-xl">Agregar</button>
+    <button onclick="comprarWhatsApp('Impresora solo Modificada','$20,499')" class="mt-2 bg-green-500 text-white px-6 py-2 rounded-xl">Comprar por WhatsApp</button>
+  </div>
+
+  <div class="producto bg-blue-100 p-6 rounded-2xl shadow border-2 border-yellow-400">
+    <h3 class="text-xl font-semibold">Impresora A4 solo Modificada</h3>
+    <img src="img/impresora a4.png" loading="lazy" class="rounded-xl mb-4 w-full">
+    <p class="text-2xl font-bold text-green-600">$12,499</p>
+    <button onclick="agregarAlCarrito('Impresora solo Modificada',12499)" class="mt-4 bg-blue-600 text-white px-6 py-2 rounded-xl">Agregar</button>
+    <button onclick="comprarWhatsApp('Impresora solo Modificada','$12,499')" class="mt-2 bg-green-500 text-white px-6 py-2 rounded-xl">Comprar por WhatsApp</button>
+  </div>
+
+
+</section>
+
+<!-- FILTROS -->
+<section class="max-w-6xl mx-auto px-4 mb-4 flex gap-3 flex-wrap">
+  <button onclick="filtrar('todos', this)" class="categoria-btn bg-black text-white px-4 py-2 rounded-xl">Todos</button>
+  <button onclick="filtrar('insumos', this)" class="categoria-btn bg-gray-200 px-4 py-2 rounded-xl">Insumos</button>
+  <button onclick="filtrar('refacciones', this)" class="categoria-btn bg-gray-200 px-4 py-2 rounded-xl">Refacciones</button>
+  <button onclick="filtrar('software', this)" class="categoria-btn bg-gray-200 px-4 py-2 rounded-xl">Software</button>
+</section>
+
+<!-- CATALOGO -->
+<section id="catalogo" class="p-8 max-w-6xl mx-auto">
+<h2 class="text-3xl font-bold text-center mb-6">📦 CATÁLOGO</h2>
+
+<div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+
+  <!-- INSUMOS -->
+  <div class="producto insumos bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/cian.png" loading="lazy" class="w-full mb-2">
+    <h3>Tinta Cian</h3><p>$800</p>
+    <button onclick="agregarAlCarrito('Tinta Cian',800)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+  <div class="producto insumos bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/amarillo.png" loading="lazy" class="w-full mb-2">
+    <h3>Tinta Amarilla</h3><p>$800</p>
+    <button onclick="agregarAlCarrito('Tinta Amarilla',800)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+  <div class="producto insumos bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/magenta.png" loading="lazy" class="w-full mb-2">
+    <h3>Tinta Magenta</h3><p>$800</p>
+    <button onclick="agregarAlCarrito('Tinta Magenta',800)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+  <div class="producto insumos bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/negro.png" loading="lazy" class="w-full mb-2">
+    <h3>Tinta Negra</h3><p>$800</p>
+    <button onclick="agregarAlCarrito('Tinta Negra',800)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+  <div class="producto insumos bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/blanco.png" loading="lazy" class="w-full mb-2">
+    <h3>Tinta Blanca</h3><p>$1300</p>
+    <button onclick="agregarAlCarrito('Tinta Blanca',1300)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+  <!-- REFACCIONES -->
+  <div class="producto refacciones bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/cabezal.png" loading="lazy" class="w-full mb-2">
+    <h3>Cabezal de Impresión</h3><p>$7300</p>
+    <button onclick="agregarAlCarrito('Cabezal de Impresión',7300)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+  <div class="producto refacciones bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/recirculacion.png" loading="lazy" class="w-full mb-2">
+    <h3>Sistema de recirculación de tinta</h3><p>$2250</p>
+    <button onclick="agregarAlCarrito('Sistema de recirculación de tinta',2250)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+  <div class="producto refacciones bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/sistema de tinta.png" loading="lazy" class="w-full mb-2">
+    <h3>Sistema de Tinta</h3><p>$2500</p>
+    <button onclick="agregarAlCarrito('Sistema de Tinta',2500)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+  <div class="producto refacciones bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/portarollo.png" loading="lazy" class="w-full mb-2">
+    <h3>Porta Rollo</h3><p>$499</p>
+    <button onclick="agregarAlCarrito('Porta Rollo',499)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+  <div class="producto refacciones bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/reiniciador.png" loading="lazy" class="w-full mb-2">
+    <h3>Reiniciador de Chip</h3><p>$600</p>
+    <button onclick="agregarAlCarrito('Reiniciador de Chip',600)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+  <!-- SOFTWARE -->
+  <div class="producto software bg-white p-4 rounded-2xl shadow text-center">
+    <img src="img/rip.png" loading="lazy" class="w-full mb-2">
+    <h3>Rip de Impresión</h3><p>$1090</p>
+    <button onclick="agregarAlCarrito('Rip de Impresión',1090)" class="bg-blue-600 text-white px-3 py-1 mt-2 rounded">Agregar</button>
+  </div>
+
+</div>
+</section>
+
+<!-- TERMINOS -->
+<section class="bg-white p-8 max-w-5xl mx-auto mt-6 rounded-2xl shadow">
+<h2 class="text-xl font-bold mb-4">📄 Términos y Condiciones</h2>
+
+<p class="text-sm mb-2">
+⏱️ <strong>Tiempo de preparación:</strong> Todos los pedidos tienen un tiempo de preparación de 5 a 7 días hábiles a partir de la confirmación del pago.
+</p>
+
+<p class="text-sm mb-2">
+💰 <strong>Pagos:</strong> Los pedidos se procesan únicamente después de recibir el pago completo o anticipo acordado.
+</p>
+
+<p class="text-sm mb-2">
+📦 <strong>Envíos:</strong> El cliente es responsable de proporcionar correctamente sus datos de envío. No nos hacemos responsables por errores en dirección o retrasos ocasionados por paquetería.
+</p>
+
+<p class="text-sm mb-2">
+⚙️ <strong>Equipos:</strong> Las impresoras y equipos son probados antes de su entrega. El uso, instalación y mantenimiento posterior son responsabilidad del cliente.
+</p>
+
+<p class="text-sm mb-2">
+🔧 <strong>Garantía:</strong> Se ofrece garantía únicamente por defectos de fabricación reportados dentro de las primeras 24 horas después de recibir el producto. EL EQUIPO CUENTA CON UNA GARANTIA DE 90 DIAS. EL CABEZAL NO APLICA DENTRO DE LA GARANTIA.
+</p>
+
+<p class="text-sm mb-2">
+❌ <strong>No devoluciones:</strong> Debido a la naturaleza de los productos, no se aceptan devoluciones ni reembolsos una vez realizado el pago.
+</p>
+
+<p class="text-sm mb-2">
+📸 <strong>Evidencia:</strong> Para cualquier aclaración, el cliente deberá proporcionar evidencia (fotos o videos) del producto recibido.
+</p>
+
+<p class="text-sm mb-2">
+⚠️ <strong>Responsabilidad:</strong> No nos hacemos responsables por daños derivados de mal uso, instalación incorrecta o falta de mantenimiento del equipo.
+</p>
+
+<p class="text-sm mb-2">
+📚 Se recomienda al cliente contar con conocimientos básicos o solicitar asesoría para el uso correcto del equipo.
+</p>
+
+<p class="text-sm">
+Al realizar una compra, el cliente acepta estos términos y condiciones.
+</p>
+</section>
+
+<!-- CARRITO -->
+<section class="bg-white p-8 max-w-5xl mx-auto mt-6 rounded-2xl shadow">
+<h2 class="text-2xl font-bold mb-4">🛒 Tu pedido</h2>
+<div id="carrito"></div>
+<p class="mt-4 text-xl font-bold">Total: $<span id="total">0</span></p>
+
+<input id="nombre" placeholder="Nombre" class="w-full p-2 mb-2 border rounded">
+<input id="telefono" placeholder="Teléfono" class="w-full p-2 mb-2 border rounded">
+<input id="direccion" placeholder="Dirección" class="w-full p-2 mb-2 border rounded">
+
+<button onclick="enviarPedidoWhatsApp()" class="mt-4 block w-full bg-green-600 text-white px-6 py-3 rounded-xl">Confirmar pedido</button>
+<button onclick="vaciarCarrito()" class="mt-4 text-sm text-red-600">Vaciar carrito</button>
+</section>
+
+<script>
+let carrito = [];
+
+function agregarAlCarrito(nombre, precio){carrito.push({nombre, precio});renderCarrito();}
+function quitarDelCarrito(i){carrito.splice(i,1);renderCarrito();}
+function vaciarCarrito(){carrito=[];renderCarrito();}
+
+function renderCarrito(){
+const cont=document.getElementById('carrito');
+const totalEl=document.getElementById('total');
+cont.innerHTML='';let total=0;
+carrito.forEach((item,i)=>{total+=item.precio;
+cont.innerHTML+=`<div class="flex justify-between bg-gray-100 p-2 mb-2 rounded"><span>${item.nombre} - $${item.precio}</span><button onclick="quitarDelCarrito(${i})">❌</button></div>`;});
+totalEl.innerText=total;}
+
+function enviarPedidoWhatsApp(){
+let mensaje="Pedido:%0A";
+const nombre=document.getElementById('nombre').value;
+const tel=document.getElementById('telefono').value;
+const dir=document.getElementById('direccion').value;
+mensaje+=`Nombre: ${nombre}%0A Tel: ${tel}%0A Dir: ${dir}%0A%0A`;
+let total=0;carrito.forEach(i=>{mensaje+=`- ${i.nombre} ($${i.precio})%0A`;total+=i.precio;});
+mensaje+=`%0ATotal: $${total}`;
+window.open(`https://wa.me/5214523374257?text=${mensaje}`);
+}
+
+function comprarWhatsApp(nombre, precio){
+const mensaje=`Hola, quiero comprar:%0A%0AProducto: ${nombre}%0APrecio: ${precio}`;
+window.open(`https://wa.me/5214523374257?text=${mensaje}`);
+}
+
+function filtrar(cat,btn){
+const productos=document.querySelectorAll('.producto');
+const botones=document.querySelectorAll('.categoria-btn');
+botones.forEach(b=>b.classList.remove('bg-black','text-white'));
+btn.classList.add('bg-black','text-white');
+productos.forEach(p=>{p.style.display=(cat==='todos'||p.classList.contains(cat))?'':'none';});
+}
+
+const search=document.getElementById('search');
+search.addEventListener('input',()=>{
+const value=search.value.toLowerCase();
+document.querySelectorAll('.producto').forEach(p=>{
+p.style.display=p.innerText.toLowerCase().includes(value)?'':'none';});
+});
+</script>
+
+</body>
+</html>
